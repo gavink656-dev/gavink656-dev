@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Gavin 👋
+
+Indie game creator and software builder based in Central Texas, turning years of hands-on game design and worldbuilding into public code.
+
+- **Current Focus:** Building out *Steal the Eggs: The Main Course*, exploring Godot, and publishing my game wiki and personal site via GitHub Pages.
+- **Background:** 8+ years of iterative game creation, mechanics design, and lore documentation on Scratch, alongside web and scripting projects.
+- **Tools:** HTML, CSS, Python, GDScript, Godot, Git & GitHub, VS Code
 
 <!--
 **gavink656-dev/gavink656-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
